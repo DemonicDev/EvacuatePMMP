@@ -1,0 +1,6 @@
+name: Evacuate
+author: DemonicDev, Tijmen Vos
+main: DemonicDev\evacuate
+api: [5.0.0, 4.0.0] #this should also work for api4 if i aint wrong?
+version: 0.1
+description: Evacuates the players on a crash to an other Server!

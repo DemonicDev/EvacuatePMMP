@@ -1,0 +1,14 @@
+# Where to send the players on a Server Crash
+
+ip: "play.cubecraft.net" # Put here the IP of your fallback server!
+port: 19132 # Put here the port!
+
+#Should we use Event based Evacuate Call, when a plugin Disables?
+eventbasedcall: false
+# false -> starts to evacuate, when this Plugin gets Disabled
+# true -> starts to evacuate, when first Plugin gets Disabled
+
+#Future Option:
+#reportcrash: true
+#
+# Idea: report the server crash to Discord and maybe to a Automation script to bring the server back online, but rn unsure
