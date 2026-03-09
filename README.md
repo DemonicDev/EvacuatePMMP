@@ -4,6 +4,10 @@ why not recode it and upload it for publicity
 # Why Evacuate?
 Players get Annoyed when they get kicked from a server during a Crash, and that they need to connect to an other server, so i came up with Evacuate, 
 that ported the players back then to a Lobby. Back then Evacuate had also Proxy support, this version doesnt, but feel free to open an Issue to request proxy Support
+# Usage:
+  Download it, put it in your Plugin Folder
+  change the ip and port in config.yml to your fallback server, 
+  i choose as default cubecraft since its a featured server and everyone knows it already
 # TODO:
 ## version 0.1: [✔️]
  Redirect to Fallback server [✔️]
